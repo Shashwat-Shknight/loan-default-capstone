@@ -1,0 +1,17 @@
+# Never commit data
+/data/raw/*
+/data/processed/*
+
+# Artifacts
+/models/*
+/reports/*
+mlruns/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# OS
+.DS_Store
